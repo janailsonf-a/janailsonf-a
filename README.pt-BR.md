@@ -118,6 +118,7 @@ Sistemas que construo e mantenho no trabalho. O código é privado, por isso nã
 | Sistema | O que faz | Stack |
 |---|---|---|
 | **[Site institucional](https://amigosdobem.org)** | amigosdobem.org — WordPress headless com plugins próprios (parceiros, transparência) expondo REST API, e automação que gera o build e publica em staging/produção | Vue · WordPress · PHP · Cloudflare Pages |
+| **Abertura de Chamados** | Organiza a manutenção das unidades da ONG (Startup do Bem) — fiz a API | Laravel · API REST |
 | **Galpão e logística** | Estoque, kardex e romaneios de um galpão de distribuição; importação do catálogo do ERP (~28 mil produtos) | Next.js · Fastify · JWT · PostgreSQL |
 | **Gestão de acervo digital** | Indexa e busca um grande acervo de fotos e vídeos, com busca por ML e app mobile (PWA) | Python · Vue · Docker · GPU |
 | **Monitoramento de rede** | Mais de 200 hosts em 2 redes, coletor remoto, alertas no Telegram e painel na TV | Zabbix · Grafana · Docker · Tailscale |
