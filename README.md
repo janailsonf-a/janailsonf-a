@@ -117,6 +117,7 @@ Systems I build and run at work. Code is private, so they don't show here — bu
 
 | System | What it does | Stack |
 |---|---|---|
+| **[Institutional website](https://amigosdobem.org)** | amigosdobem.org — headless WordPress with custom plugins (partners, transparency) exposing REST APIs, plus automated build & publish to staging/production | Vue · WordPress · PHP · Cloudflare Pages |
 | **Warehouse & logistics** | Inventory, stock ledger and shipping manifests for a distribution warehouse; ERP catalog import (~28k products) | Next.js · Fastify · JWT · PostgreSQL |
 | **Digital asset manager** | Indexes and searches a large photo/video archive, with ML-based search and a mobile PWA | Python · Vue · Docker · GPU |
 | **Network monitoring** | 200+ hosts across 2 networks, remote collector, Telegram alerts, wall dashboard | Zabbix · Grafana · Docker · Tailscale |
