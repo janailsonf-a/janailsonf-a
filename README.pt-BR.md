@@ -121,6 +121,7 @@ Sistemas que construo e mantenho no trabalho. O código é privado, por isso nã
 | **Abertura de Chamados** | Organiza a manutenção das unidades da ONG (Startup do Bem) — fiz a API | Laravel · API REST |
 | **Galpão e logística** | Estoque, kardex e romaneios de um galpão de distribuição; importação do catálogo do ERP (~28 mil produtos) | Next.js · Fastify · JWT · PostgreSQL |
 | **Gestão de acervo digital** | Indexa e busca um grande acervo de fotos e vídeos, com busca por ML e app mobile (PWA) | Python · Vue · Docker · GPU |
+| **IoT Termohigrômetro** | Dispositivo com ESP32 que monitora temperatura e umidade onde a ONG armazena medicamentos | ESP32 · IoT |
 | **Monitoramento de rede** | Mais de 200 hosts em 2 redes, coletor remoto, alertas no Telegram e painel na TV | Zabbix · Grafana · Docker · Tailscale |
 
 ---

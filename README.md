@@ -121,6 +121,7 @@ Systems I build and run at work. Code is private, so they don't show here — bu
 | **Maintenance tickets** | Tracks maintenance requests across the NGO's units (Startup do Bem) — I built the API | Laravel · REST API |
 | **Warehouse & logistics** | Inventory, stock ledger and shipping manifests for a distribution warehouse; ERP catalog import (~28k products) | Next.js · Fastify · JWT · PostgreSQL |
 | **Digital asset manager** | Indexes and searches a large photo/video archive, with ML-based search and a mobile PWA | Python · Vue · Docker · GPU |
+| **IoT thermo-hygrometer** | ESP32 device monitoring temperature and humidity where the NGO stores medicines | ESP32 · IoT |
 | **Network monitoring** | 200+ hosts across 2 networks, remote collector, Telegram alerts, wall dashboard | Zabbix · Grafana · Docker · Tailscale |
 
 ---
