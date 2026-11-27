@@ -1,3 +1,5 @@
+<p align="right">🇺🇸 English · <a href="README.pt-BR.md">🇧🇷 Português</a></p>
+
 <h1 align="center">Hi, I'm Janailson Almeida 👋</h1>
 
 <p align="center">
